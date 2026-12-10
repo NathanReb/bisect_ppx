@@ -9,5 +9,4 @@
  (enabled_if (>= %{ocaml_version} 5.2))
  (deps
   ../test.sh
-  (package bisect_ppx))
- (alias compatible))
+  (package bisect_ppx)))
