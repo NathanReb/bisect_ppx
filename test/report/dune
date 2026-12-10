@@ -5,5 +5,4 @@
   test_merge1.ml
   test_merge2.ml
   empty.ml
-  (package bisect_ppx))
- (alias compatible))
+  (package bisect_ppx)))

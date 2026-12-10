@@ -1,5 +1,4 @@
 (cram
  (deps
   ../test.sh
-  (package bisect_ppx))
- (alias compatible))
+  (package bisect_ppx)))
